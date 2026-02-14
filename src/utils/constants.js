@@ -1,3 +1,16 @@
+// Country Capital Data
+export const COUNTRY_CAPITALS = {
+  India: {
+    capital: "New Delhi",
+    country: "India",
+    continent: "Asia",
+    population: "32.9 million",
+    established: 1931,
+    currency: "Indian Rupee (INR)",
+    languages: ["Hindi", "English"],
+  },
+};
+
 export const PERMISSIONS = {
   // User Management
   CREATE_USER: "create_user",
